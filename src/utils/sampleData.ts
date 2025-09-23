@@ -44,12 +44,12 @@ export const sampleCandidates = [
   {
     id: '1',
     jobId: '1',
-    name: 'Sarah Johnson',
-    email: 'sarah.j@example.com',
+    name: 'Sumit Kumar Yadav',
+    email: 'sumit.j@example.com',
     phone: '(555) 123-4567',
     resumeUrl: 'https://example.com/resume/sarah-johnson',
     status: 'interview_scheduled',
-    appliedAt: '2024-03-11T09:15:00.000Z',
+    appliedAt: '2025-09-11T09:15:00.000Z',
     skills: ['React', 'TypeScript', 'Redux', 'Node.js'],
     experience: '7 years of experience in frontend development\nLed team of 5 developers\nImplemented major features for Fortune 500 clients'
   },
@@ -61,19 +61,19 @@ export const sampleCandidates = [
     phone: '(555) 987-6543',
     resumeUrl: 'https://example.com/resume/michael-chen',
     status: 'under_review',
-    appliedAt: '2024-03-13T14:20:00.000Z',
+    appliedAt: '2025-09-21T14:20:00.000Z',
     skills: ['React', 'JavaScript', 'AWS', 'GraphQL'],
     experience: '5 years of frontend development\nSpecialized in performance optimization\nContributed to open source projects'
   },
   {
     id: '3',
     jobId: '2',
-    name: 'Emily Davis',
+    name: 'Emily deol',
     email: 'emily.d@example.com',
     phone: '(555) 567-8910',
     resumeUrl: 'https://example.com/resume/emily-davis',
     status: 'shortlisted',
-    appliedAt: '2024-03-14T16:50:00.000Z',
+    appliedAt: '2025-08-14T16:50:00.000Z',
     skills: ['React', 'Node.js', 'Express', 'MongoDB'],
     experience: '6 years as a full-stack developer\nExperience in REST API design and microservices\nWorked with agile teams to deliver scalable products'
   },
@@ -85,31 +85,31 @@ export const sampleCandidates = [
     phone: '(555) 234-7890',
     resumeUrl: 'https://example.com/resume/raj-patel',
     status: 'interview_scheduled',
-    appliedAt: '2024-03-15T08:30:00.000Z',
+    appliedAt: '2025-07-15T08:30:00.000Z',
     skills: ['React', 'Node.js', 'AWS', 'GraphQL', 'Docker'],
     experience: '4 years in full-stack development\nSkilled in cloud deployment and scaling\nWorked with cross-functional teams to deliver on-time projects'
   },
   {
     id: '5',
     jobId: '3',
-    name: 'Laura Kim',
-    email: 'laura.k@example.com',
+    name: 'Dhruv Rohilla',
+    email: 'dhruv.k@example.com',
     phone: '(555) 678-1234',
     resumeUrl: 'https://example.com/resume/laura-kim',
     status: 'applied',
-    appliedAt: '2024-03-16T11:15:00.000Z',
+    appliedAt: '2025-08-16T11:15:00.000Z',
     skills: ['UI/UX Design', 'Figma', 'Adobe XD', 'User Research'],
     experience: '5 years of experience in UI/UX design\nSpecializes in user-centered design\nCreated responsive designs for e-commerce and mobile applications'
   },
   {
     id: '6',
     jobId: '1',
-    name: 'Carlos Rivera',
-    email: 'carlos.r@example.com',
+    name: 'Mukul Yadav',
+    email: 'mukul.r@example.com',
     phone: '(555) 321-8765',
     resumeUrl: 'https://example.com/resume/carlos-rivera',
     status: 'hired',
-    appliedAt: '2024-03-17T10:10:00.000Z',
+    appliedAt: '2025-03-17T10:10:00.000Z',
     skills: ['React', 'Redux', 'JavaScript', 'TypeScript'],
     experience: '8 years in frontend development\nExperienced with modern JavaScript frameworks\nLed frontend teams in agile environments'
   },
@@ -121,7 +121,7 @@ export const sampleCandidates = [
     phone: '(555) 456-7891',
     resumeUrl: 'https://example.com/resume/aisha-khan',
     status: 'under_review',
-    appliedAt: '2024-03-18T13:40:00.000Z',
+    appliedAt: '2025-06-18T13:40:00.000Z',
     skills: ['UI/UX Design', 'Prototyping', 'Figma', 'InVision'],
     experience: '3 years in UI/UX design\nDeveloped wireframes and prototypes for mobile and web\nConducted user research and A/B testing to optimize user journeys'
   },
@@ -133,7 +133,7 @@ export const sampleCandidates = [
     phone: '(555) 789-0123',
     resumeUrl: 'https://example.com/resume/ben-howard',
     status: 'rejected',
-    appliedAt: '2024-03-19T14:30:00.000Z',
+    appliedAt: '2025-03-19T14:30:00.000Z',
     skills: ['Full Stack Development', 'React', 'Node.js', 'MongoDB'],
     experience: '3 years in full-stack development\nWorked on scalable backend APIs\nImplemented UI components for React applications'
   },
@@ -156,7 +156,7 @@ export const sampleAssessments = [
   {
     id: '1',
     jobId: '1',
-    title: 'React Advanced Concepts',
+    title: 'React Concepts',
     timeLimit: 45,
     questions: [
       {
@@ -186,7 +186,7 @@ export const sampleAssessments = [
   {
     id: '2',
     jobId: '2',
-    title: 'Full Stack Development Skills',
+    title: 'Full Stack Development ',
     timeLimit: 60,
     questions: [
       {
